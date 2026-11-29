@@ -1,0 +1,235 @@
+{
+ "Drinks": [
+  [
+   "Coffee",
+   "Hot ₹280 · Iced and cold brew ₹340 · Signature lattes ₹420",
+   "Espresso,Double Espresso,Ristretto,Lungo,Doppio,Espresso Macchiato,Cortado,Cappuccino,Flat White,Café Latte,Café Mocha,Café Breve,Affogato,Marocchino,Americano,Long Black,Turkish Coffee,French Press,Pour-Over Coffee,Moka Pot Coffee,Vietnamese Black Coffee,Café Cubano,Café de Olla,Japanese Pour-Over,Iced Americano,Iced Latte,Iced Mocha,Iced Caramel Latte,Iced Vanilla Latte,Iced Spanish Latte,Iced White Mocha,Iced Hazelnut Latte,Iced Coconut Latte,Iced Cinnamon Latte,Cold Brew,Nitro Cold Brew,Vanilla Cold Brew,Sweet Cream Cold Brew,Orange Cold Brew,Coconut Cold Brew,Coffee Tonic,Caramel Cold Brew,Spanish Latte,Honey Latte,Pistachio Latte,Rose Latte,Salted Caramel Latte,Tiramisu Latte,Cinnamon Dolce Latte,Red Velvet Coffee,Hot Velvet Coffee"
+  ],
+  [
+   "Tea",
+   "Classic ₹240 · Premium and iced ₹320",
+   "Classic Milk Tea,Masala Chai,Ginger Tea,Cardamom Tea,Elaichi Masala Chai,Kashmiri Kahwa,Saffron Tea,English Breakfast Tea,Earl Grey,Darjeeling Tea,Assam Tea,Nilgiri Tea,Green Tea,Jasmine Green Tea,Chamomile Tea,Peppermint Tea,Hibiscus Tea,Lemon Honey Tea,Tulsi Tea,Oolong Tea,White Tea,Rose Tea,Kashmiri Pink Tea,Lemon Ginger Tea,Peach Iced Tea,Lemon Iced Tea,Classic Iced Tea,Passion Fruit Iced Tea,Mango Iced Tea,Berry Iced Tea"
+  ],
+  [
+   "Milkshakes",
+   "₹380",
+   "Vanilla,Chocolate,Strawberry,Mango,Banana,Butterscotch,Blueberry,Black Currant,Pineapple,Rose,Kesar,Coconut,Apple,Raspberry,Peach,Lychee,Kiwi,Mixed Berry,Pomegranate,Watermelon"
+  ],
+  [
+   "Premium Ice Cream Shakes",
+   "₹480",
+   "Oreo,KitKat,Ferrero Rocher,Kinder Bueno,Snickers,Biscoff,Dairy Milk,M&M’s,Cookies & Cream,Chocolate Chip,Rocky Road,Mint Chocolate,Pistachio,Belgian Chocolate,Salted Caramel,Cheesecake,Black Forest,Tiramisu,Chocolate Fudge,Brownie Crunch"
+  ],
+  [
+   "Cake Shakes",
+   "₹520",
+   "Red Velvet,Black Forest,Chocolate Truffle,Brownie,Vanilla,Pineapple,White Forest,Tiramisu,Oreo,Strawberry,Blueberry Cheesecake,Chocolate Fudge,Caramel,Rainbow,Coffee Walnut,Ferrero,KitKat,Biscoff,Death by Chocolate,German Chocolate"
+  ],
+  [
+   "Thick Shakes",
+   "₹450",
+   "Belgian Chocolate,Dark Chocolate,Double Chocolate,Triple Chocolate,Salted Caramel,Hazelnut,Strawberry Cheesecake,Blueberry Cheesecake,Mango Cream,Vanilla Bean,Pistachio,Red Velvet,Chocolate Hazelnut,Biscoff,Oreo,Brownie,Peanut Butter,Ferrero,Cookies & Cream,Rocky Road"
+  ],
+  [
+   "Pastries & Dessert Cakes",
+   "Pastries ₹280 · Cakes, tarts and cheesecakes ₹380",
+   "Chocolate Truffle Pastry,Black Forest Pastry,White Forest Pastry,Red Velvet Pastry,Pineapple Pastry,Butterscotch Pastry,Dutch Chocolate Pastry,Blueberry Cheesecake,New York Cheesecake,Strawberry Cheesecake,Lotus Biscoff Cheesecake,Oreo Cheesecake,Tiramisu Slice,Coffee Walnut Cake,Chocolate Fudge Cake,German Chocolate Cake,Carrot Cake,Vanilla Cake,Rainbow Cake,Opera Cake,Mango Mousse Cake,Rasmalai Cake,Gulab Jamun Cake,Ferrero Rocher Cake,KitKat Cake,Brownie,Blondie,Chocolate Lava Cake,Éclair,Macarons,Cinnamon Roll,Cupcakes,Banoffee Pie,Lemon Tart,Chocolate Tart"
+  ],
+  [
+   "Mocktails",
+   "₹360",
+   "Virgin Mojito,Blue Lagoon,Green Apple Mojito,Watermelon Mojito,Strawberry Mojito,Passion Fruit Mojito,Classic Shirley Temple,Sunrise Cooler,Cranberry Cooler,Mango Mint Cooler,Peach Iced Cooler,Kiwi Cooler,Lychee Cooler,Pomegranate Fizz,Orange Blossom Fizz,Berry Blast,Blueberry Fizz,Cucumber Mint Cooler,Lemon Mint Fizz,Guava Chilli Cooler,Pineapple Ginger Fizz,Tropical Punch,Virgin Piña Colada,Citrus Splash,Pine & Pour Signature Cooler"
+  ],
+  [
+   "Ice Cream Scoops & Sundaes",
+   "Scoop ₹180 · Sundae ₹420",
+   "Vanilla Scoop,Chocolate Scoop,Strawberry Scoop,Mango Scoop,Butterscotch Scoop,Black Currant Scoop,Pistachio Scoop,Kesar Pista Scoop,Cookies & Cream Scoop,Belgian Chocolate Scoop,Mint Chocolate Scoop,Salted Caramel Scoop,Blueberry Scoop,Rocky Road Scoop,Tender Coconut Scoop,Classic Hot Fudge Sundae,Brownie Sundae,Chocolate Overload Sundae,Banana Split,Caramel Crunch Sundae,Oreo Sundae,Cookie Crumble Sundae,Nutty Chocolate Sundae,Fruit & Cream Sundae,Pine & Pour Royal Sundae"
+  ],
+  [
+   "Customise Your Ice Cream",
+   "Build yours from ₹360 · Add-ons ₹60 each",
+   "Base: Vanilla, Chocolate, Strawberry, Mango, Butterscotch, Cookies & Cream|Premium base: Belgian Chocolate, Pistachio, Kesar Pista, Salted Caramel|Toppings: Almonds, Cashews, Walnuts, Pistachios, Choco Chips, Sprinkles|Crunch: Brownie Bites, Cookie Crumble, Waffle Pieces, Choco Wafer, Granola|Fruit: Strawberry, Banana, Mango, Kiwi, Blueberry, Mixed Fruit|Sauces: Chocolate, White Chocolate, Caramel, Strawberry, Biscoff|Serving: Cup, Waffle Cone, Brownie Bowl, Sundae Glass|Size: Single Scoop, Double Scoop, Triple Scoop, Sharing Tub|Add-ons: Whipped Cream, Extra Scoop, Waffle Stick, Cherry|Create your own Pine & Pour signature combination"
+  ],
+  [
+   "Fresh Juices",
+   "₹260",
+   "Orange,Sweet Lime,Mosambi,Apple,Pineapple,Watermelon,Muskmelon,Pomegranate,Carrot,Beetroot,Carrot-Orange,Apple-Carrot,Pineapple-Mint,Watermelon-Mint,ABC Juice,Mixed Fruit,Mango,Guava,Kiwi,Strawberry,Litchi,Pear,Grapefruit,Cucumber-Lemon,Pine & Pour Seasonal Juice"
+  ],
+  [
+   "Indian Traditional Drinks",
+   "₹220",
+   "Sweet Lassi,Salted Lassi,Mango Lassi,Rose Lassi,Kesar Lassi,Dry Fruit Lassi,Masala Chaas,Plain Chaas,Jeera Chaas,Sweet Buttermilk,Jaljeera,Aam Panna,Shikanji,Nimbu Pani,Bel Sharbat,Rooh Afza Milk,Badam Milk,Kesar Milk,Thandai,Rose Milk,Masala Milk,Turmeric Milk,Sattu Drink,Kokum Sharbat,Sugarcane Juice,Fresh Coconut Water,Sol Kadhi,Ragi Malt,Kanji,Gur Ka Sharbat,Rabri Milk,Pista Milk,Falooda,Kulhad Chai,Masala Chai,Kashmiri Kahwa,Filter Coffee,South Indian Buttermilk,Pine & Pour Special Lassi,Pine & Pour Traditional Cooler"
+  ]
+ ],
+ "Breakfast": [
+  [
+   "Traditional Indian Breakfast",
+   "Parathas and chillas ₹260 · Poori and bhature plates ₹320",
+   "Aloo Paratha,Paneer Paratha,Gobi Paratha,Mooli Paratha,Onion Paratha,Mixed Vegetable Paratha,Lachha Paratha,Methi Paratha,Missi Roti with Curd,Poori Bhaji,Chole Bhature,Bedmi Poori with Aloo,Kachori with Aloo Sabzi,Dal Poori,Puri Halwa,Moong Dal Chilla,Besan Chilla,Paneer Chilla,Stuffed Kulcha with Chole,Thepla with Curd"
+  ],
+  [
+   "Indian Regional Breakfast",
+   "Dosa, idli and uttapam ₹280 · Platters ₹340",
+   "Masala Dosa,Plain Dosa,Mysore Masala Dosa,Rava Dosa,Onion Uttapam,Idli Sambar,Medu Vada,Pongal,Upma,Poha,Indori Poha,Sabudana Khichdi,Dhokla,Khandvi,Appam with Vegetable Stew,Puttu with Kadala Curry,Akki Roti,Pesarattu,Misal Pav,Pav Bhaji"
+  ],
+  [
+   "Bread, Bun & Bakery Breakfast",
+   "Toasts and buns ₹220 · Croissants and bagels ₹320",
+   "Bun Maska,Butter Toast,Jam Toast,Cheese Toast,Garlic Bread,Masala Cheese Toast,Avocado Toast,Sourdough Toast,French Toast,Croissant,Chocolate Croissant,Almond Croissant,Brioche Toast,Cinnamon Roll,Bagel with Cream Cheese,Herb Focaccia,Pita with Hummus,Stuffed Bread Roll,Cheese Bun,Multigrain Toast"
+  ],
+  [
+   "Sandwich Collection",
+   "₹320",
+   "Classic Veg Sandwich,Grilled Cheese Sandwich,Bombay Masala Sandwich,Paneer Tikka Sandwich,Corn & Cheese Sandwich,Mushroom Melt Sandwich,Club Sandwich,Pesto Mozzarella Sandwich,Mediterranean Sandwich,Coleslaw Sandwich,Cucumber Cream Cheese Sandwich,Mexican Bean Sandwich,Caprese Sandwich,Tandoori Paneer Sandwich,Pine & Pour Signature Sandwich"
+  ],
+  [
+   "Salad Collection",
+   "₹340",
+   "Garden Fresh Salad,Greek Salad,Caesar-Style Veg Salad,Rainbow Salad,Sprout Salad,Chickpea Salad,Paneer Tikka Salad,Quinoa Salad,Avocado Salad,Watermelon Feta-Style Salad,Mediterranean Salad,Coleslaw,Asian Sesame Salad,Fruit & Nut Salad,Pine & Pour Power Salad"
+  ],
+  [
+   "Continental Breakfast",
+   "Eggs and toasts ₹320 · Pancakes and waffles ₹380 · Breakfast platter ₹520",
+   "Classic Pancakes,Blueberry Pancakes,Chocolate Chip Pancakes,Belgian Waffles,Strawberry Waffles,Nutella Waffles,French Toast,Hash Browns,Baked Beans on Toast,Mushroom on Toast,Vegetable Omelette,Cheese Omelette,Scrambled Eggs,Sunny-Side-Up Eggs,Breakfast Platter"
+  ],
+  [
+   "Wraps & Rolls",
+   "₹330",
+   "Paneer Tikka Wrap,Mexican Bean Wrap,Falafel Wrap,Veggie Hummus Wrap,Peri Peri Paneer Roll,Kathi Paneer Roll,Aloo Tikki Roll,Cheese Corn Roll,Mushroom Wrap,Schezwan Veg Roll,Grilled Vegetable Wrap,Pine & Pour Signature Wrap"
+  ],
+  [
+   "Healthy Breakfast Bowls",
+   "₹360",
+   "Overnight Oats,Muesli & Yogurt Bowl,Granola Fruit Bowl,Peanut Butter Banana Bowl,Chia Pudding Bowl,Acai-Style Berry Bowl,Quinoa Breakfast Bowl,Fresh Fruit & Nut Bowl,Greek Yogurt Bowl,Protein-Style Chickpea Bowl,Apple Cinnamon Oats,Pine & Pour Energy Bowl"
+  ],
+  [
+   "Pasta & Light Café Meals",
+   "₹420",
+   "Alfredo Pasta,Arrabbiata Pasta,Pink Sauce Pasta,Pesto Pasta,Mushroom Cream Pasta,Mac and Cheese,Baked Vegetable Pasta,Vegetable Lasagna,Mushroom Risotto,Tomato Basil Spaghetti,Spinach Ricotta Ravioli,Pine & Pour Signature Pasta"
+  ],
+  [
+   "Pizza & Open Toast",
+   "Open toast ₹320 · Pizza ₹520",
+   "Classic Margherita Pizza,Farmhouse Pizza,Four Cheese Pizza,Paneer Tikka Pizza,Mexican Pizza,Mushroom Pizza,Pesto Vegetable Pizza,Peri Peri Pizza,Mediterranean Pizza,Pine & Pour Signature Pizza,Bruschetta,Tomato Basil Open Toast,Mushroom Cheese Open Toast,Avocado Open Toast,Corn & Cheese Open Toast"
+  ]
+ ],
+ "Lunch": [
+  [
+   "Indian Thali Collection",
+   "",
+   "Mini Veg Thali~180~dal, roti, rice and sabzi;North Indian Thali~250~dal, paneer, sabzi, roti, rice and salad;Deluxe Veg Thali~320~two sabzis, dal makhani, paneer, rice and breads;Punjabi Thali~290~chole, dal, paneer, naan and rice;Rajasthani Thali~280~dal baati and churma;Gujarati Thali~270~kadhi, dal, sabzi, rotli and rice;South Indian Meals~240~sambar, rasam, rice, poriyal and curd;Jain Thali~250;Pine & Pour Special Thali~350"
+  ],
+  [
+   "North Indian Main Course",
+   "",
+   "Paneer Butter Masala~240;Shahi Paneer~260;Kadai Paneer~250;Palak Paneer~240;Matar Paneer~230;Paneer Lababdar~270;Malai Kofta~260;Vegetable Korma~240;Mix Veg Curry~210;Dum Aloo~220;Chole Masala~190;Rajma Masala~190;Dal Tadka~180;Dal Makhani~230;Yellow Dal Fry~180;Mushroom Masala~250;Mushroom Do Pyaza~260;Punjabi Kadhi Pakora~190"
+  ],
+  [
+   "Indian Breads & Accompaniments",
+   "",
+   "Plain Roti~20;Butter Roti~25;Tandoori Roti~30;Butter Tandoori Roti~35;Plain Naan~50;Butter Naan~60;Garlic Naan~80;Cheese Naan~110;Stuffed Kulcha~90;Amritsari Kulcha~120;Laccha Paratha~70;Pudina Paratha~70;Missi Roti~50;Roomali Roti~50;Malabar Parotta~80"
+  ],
+  [
+   "Rice & Biryani Collection",
+   "",
+   "Steamed Rice~100;Jeera Rice~140;Peas Pulao~160;Vegetable Pulao~170;Paneer Pulao~200;Veg Fried Rice~180;Schezwan Fried Rice~200;Veg Dum Biryani~220;Hyderabadi Veg Biryani~240;Paneer Biryani~250;Mushroom Biryani~240;Kashmiri Pulao~230;Lemon Rice~160;Curd Rice~150;Rajma Rice Bowl~190;Chole Rice Bowl~190"
+  ],
+  [
+   "Italian Lunch Collection",
+   "",
+   "Alfredo Pasta~250;Arrabbiata Pasta~240;Pink Sauce Pasta~260;Pesto Pasta~270;Mushroom Cream Pasta~280;Mac and Cheese~250;Baked Vegetable Pasta~290;Vegetable Lasagna~320;Mushroom Risotto~300;Four Cheese Risotto~330;Tomato Basil Spaghetti~260;Spinach Ricotta Ravioli~340"
+  ],
+  [
+   "Asian & Chinese Lunch",
+   "",
+   "Veg Hakka Noodles~180;Chilli Garlic Noodles~200;Schezwan Noodles~210;Singapore Noodles~220;Veg Manchurian Gravy~200;Dry Veg Manchurian~190;Chilli Paneer~240;Honey Chilli Potato~190;Veg Spring Rolls~180;Thai Green Curry with Rice~290;Thai Red Curry with Rice~290;Asian Stir Fry Vegetables~240;Korean-Style Gochujang Tofu Bowl~280;Vegetable Sushi Rolls~260;Teriyaki Tofu Rice Bowl~280"
+  ],
+  [
+   "Burgers & Gourmet Sandwiches",
+   "",
+   "Classic Veg Burger~150;Cheese Veg Burger~180;Crispy Paneer Burger~210;Mexican Bean Burger~200;Mushroom Swiss Burger~230;Peri Peri Burger~190;Double Cheese Burger~230;Pine & Pour Signature Burger~260;Grilled Paneer Sandwich~190;Pesto Mozzarella Sandwich~220;Mediterranean Sandwich~220;Mushroom Melt Sandwich~220"
+  ],
+  [
+   "Lunch Bowls & Healthy Meals",
+   "",
+   "Classic Buddha Bowl~250;Mexican Burrito Bowl~260;Paneer Tikka Rice Bowl~240;Mediterranean Falafel Bowl~270;Quinoa Vegetable Bowl~280;Asian Tofu Bowl~270;Chickpea Protein Bowl~230;Grilled Vegetable Bowl~240;Avocado Rice Bowl~290;Teriyaki Paneer Bowl~270;Hummus & Pita Bowl~240;Sweet Potato & Quinoa Bowl~260"
+  ],
+  [
+   "Pizza Collection",
+   "",
+   "Classic Margherita~240;Farmhouse Pizza~290;Four Cheese Pizza~330;Paneer Tikka Pizza~300;Mexican Pizza~290;Mushroom Pizza~280;Pesto Vegetable Pizza~310;Peri Peri Pizza~290;Mediterranean Pizza~320;Pine & Pour Signature Pizza~350"
+  ],
+  [
+   "Sides & Starters",
+   "",
+   "Classic French Fries~120;Peri Peri Fries~150;Cheese Fries~180;Loaded Nachos~220;Cheese Garlic Bread~160;Bruschetta~180;Potato Wedges~140;Crispy Corn~170;Veg Spring Rolls~180;Cheese Balls~190;Paneer Tikka~240;Hummus with Pita~210;Stuffed Mushroom~230;Mozzarella Sticks~220"
+  ],
+  [
+   "Lunch Combos & Meal Deals",
+   "",
+   "Indian Lunch Combo~220~dal, rice, two rotis and sabzi;Punjabi Combo~230~chole, two kulchas and salad;Paneer Meal~290~paneer curry, two naan and rice;Biryani Combo~260~veg biryani, raita and salad;Burger Combo~280~veg burger, fries and drink;Pasta Combo~320~pasta, garlic bread and drink;Pizza Combo~350~personal pizza, fries and drink;Wrap Combo~290~paneer wrap, fries and juice;Healthy Lunch Combo~340~salad, rice bowl and fresh juice;Pine & Pour Grand Lunch~399~chef-selected main, side and beverage"
+  ]
+ ],
+ "Dinner": [
+  [
+   "Premium Indian Dinner Thalis",
+   "",
+   "Classic Dinner Thali~250;Punjabi Dinner Thali~320;Royal Veg Thali~399;Paneer Special Thali~350;Rajasthani Royal Thali~350;Gujarati Dinner Thali~320;South Indian Dinner Meal~280;Jain Special Thali~300;Pine & Pour Grand Thali~499"
+  ],
+  [
+   "Special Paneer & Indian Curries",
+   "",
+   "Paneer Tikka Masala~280;Paneer Lababdar~290;Shahi Paneer~280;Kadai Paneer~270;Paneer Butter Masala~270;Paneer Handi~290;Paneer Do Pyaza~270;Methi Malai Paneer~290;Khoya Paneer~310;Paneer Pasanda~320;Stuffed Paneer Kofta~320;Pine & Pour Royal Paneer Curry~350"
+  ],
+  [
+   "Royal Indian Vegetarian Curries",
+   "",
+   "Dal Makhani~250;Dal Bukhara~290;Malai Kofta~290;Vegetable Kofta Curry~270;Navratan Korma~290;Mushroom Masala~270;Mushroom Matar~270;Palak Corn~240;Kashmiri Dum Aloo~260;Veg Diwani Handi~280;Subz Miloni~290;Pine & Pour Royal Handi~350"
+  ],
+  [
+   "Tandoori & Sizzling Starters",
+   "",
+   "Classic Paneer Tikka~250;Achari Paneer Tikka~270;Malai Paneer Tikka~290;Tandoori Mushroom~270;Stuffed Tandoori Aloo~230;Hara Bhara Kebab~220;Veg Seekh Kebab~240;Dahi Ke Kebab~250;Tandoori Broccoli~260;Tandoori Platter~399;Pine & Pour Royal Starter Platter~499"
+  ],
+  [
+   "Dum Biryani & Royal Rice",
+   "",
+   "Hyderabadi Veg Dum Biryani~260;Royal Paneer Biryani~290;Mushroom Dum Biryani~280;Kashmiri Pulao~260;Lucknowi Veg Biryani~280;Pine & Pour Special Biryani~330;Saffron Pulao~250;Dum Handi Pulao~270;Jeera Rice~140;Dal Khichdi~190"
+  ],
+  [
+   "Premium Indian Breads",
+   "",
+   "Butter Naan~60;Garlic Naan~80;Cheese Garlic Naan~120;Stuffed Kulcha~100;Paneer Kulcha~120;Peshawari Naan~130;Kashmiri Naan~130;Laccha Paratha~80;Pudina Paratha~80;Missi Roti~60;Roomali Roti~60;Tandoori Roti~35"
+  ],
+  [
+   "Italian Fine Dining",
+   "",
+   "Truffle Mushroom Pasta~350;Four Cheese Pasta~330;Spinach Ricotta Ravioli~360;Vegetable Lasagna~340;Mushroom Risotto~350;Creamy Pesto Penne~300;Baked Mac and Cheese~320;Alfredo Fettuccine~290;Arrabbiata Spaghetti~280;Pine & Pour Signature Pasta~399"
+  ],
+  [
+   "Asian & Oriental Dinner",
+   "",
+   "Thai Green Curry with Rice~320;Thai Red Curry with Rice~320;Japanese Vegetable Ramen~290;Korean Gochujang Tofu Bowl~300;Teriyaki Paneer Rice Bowl~290;Vegetable Sushi Platter~320;Chilli Garlic Noodles~230;Singapore Noodles~250;Schezwan Fried Rice~230;Asian Vegetable Hot Pot~350;Korean Crispy Tofu~270;Pine & Pour Asian Feast~399"
+  ],
+  [
+   "Gourmet Pizza & Flatbreads",
+   "",
+   "Margherita~250;Four Cheese Pizza~350;Truffle Mushroom Pizza~370;Burrata Pesto Pizza~399;Paneer Tikka Pizza~320;Mediterranean Pizza~330;Farmhouse Deluxe~320;Mexican Fiesta Pizza~310;Pine & Pour Signature Pizza~399"
+  ],
+  [
+   "Sizzlers & Dinner Platters",
+   "",
+   "Classic Veg Sizzler~320;Paneer Steak Sizzler~380;Mexican Rice Sizzler~350;Chinese Noodle Sizzler~330;Italian Pasta Sizzler~370;Mushroom Sizzler~380;Pine & Pour Royal Sizzler~449;Family Sharing Platter~699"
+  ],
+  [
+   "Premium Dinner Combos",
+   "",
+   "Punjabi Dinner~399~paneer curry, dal, two naan and rice;Royal Indian Dinner~499~two curries, breads, rice and dessert;Biryani Dinner~329~dum biryani, raita and starter;Italian Dinner~399~pasta, garlic bread and mocktail;Pizza Dinner~399~pizza, sides and mocktail;Asian Dinner~399~main course, rice or noodles and starter;Sizzler Dinner~449~sizzler and beverage;Couple Dinner~899~two mains, two drinks and shared dessert;Family Dinner~1499~four mains, breads, rice and sides;Pine & Pour Grand Feast~1999~chef’s selection of premium dishes"
+  ],
+  [
+   "Dinner Desserts",
+   "",
+   "Sizzling Brownie~220;Chocolate Lava Cake~190;Gulab Jamun with Rabri~160;Rasmalai~150;Baked Cheesecake~240;Tiramisu~260;Chocolate Mousse~180;Brownie Sundae~250;Kulfi Falooda~180;Pine & Pour Signature Dessert~299"
+  ]
+ ]
+}

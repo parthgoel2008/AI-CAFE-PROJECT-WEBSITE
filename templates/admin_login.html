@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Staff sign in{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap narrow">
+<h1 class="ptitle">Staff sign in</h1>
+<form method="post" class="lform stack">
+  <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+  <label>Admin password<input type="password" name="password" required autocomplete="current-password"></label>
+  <button class="btn" type="submit">Sign in</button>
+</form>
+</div></section>
+{% endblock %}

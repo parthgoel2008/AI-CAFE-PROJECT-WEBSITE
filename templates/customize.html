@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="max-width:600px; margin:40px auto; padding:20px; text-align:center;">
+  <h1>✨ AI Food Customizer</h1>
+  <p>Make your own Paneer Tikka</p>
+
+  <h3>1. Pick Your Mood</h3>
+  <select id="mood" style="padding:10px; width:100%;">
+    <option value="Spicy">Spicy 🔥</option>
+    <option value="Creamy">Creamy</option>
+    <option value="Healthy">Healthy</option>
+    <option value="Cheesy">Cheesy</option>
+  </select>
+
+  <h3>2. Pick Your Diet</h3>
+  <select id="diet" style="padding:10px; width:100%;">
+    <option value="Normal">Normal</option>
+    <option value="Jain">Jain (No Onion-Garlic)</option>
+    <option value="High Protein">High Protein</option>
+    <option value="Low Calorie">Low Calorie</option>
+  </select>
+
+  <h3>3. Spice Level</h3>
+  <select id="spice" style="padding:10px; width:100%;">
+    <option value="Mild">Mild</option>
+    <option value="Medium">Medium</option>
+    <option value="Dehradun Hot">Dehradun Hot 🔥🔥</option>
+  </select>
+
+  <br><br>
+  <button onclick="makeDish()" style="background:#c9a227; color:white; padding:15px 30px; border:none; font-size:18px; border-radius:10px;">Create My Dish ✨</button>
+
+  <div id="result" style="margin-top:30px; padding:20px; background:#fff8e1; border-radius:15px; display:none;">
+    <h2 id="dishName"></h2>
+    <p id="dishDesc"></p>
+    <h3 id="dishPrice"></h3>
+    <button style="background:black; color:white; padding:12px 25px; border:none; border-radius:8px;">Add to Order</button>
+  </div>
+</div>
+
+<script>
+function makeDish(){
+  let mood = document.getElementById('mood').value;
+  let diet = document.getElementById('diet').value;
+  let spice = document.getElementById('spice').value;
+
+  let price = 249;
+  if(mood == 'Cheesy') price += 50;
+  if(mood == 'Healthy') price -= 20;
+  if(diet == 'High Protein') price += 40;
+  if(spice == 'Dehradun Hot') price += 20;
+
+  document.getElementById('dishName').innerText = mood + " " + diet + " Paneer Tikka";
+  document.getElementById('dishDesc').innerText = "Your custom AI creation: " + mood + " style, " + diet + " friendly, with " + spice + " spice. Made fresh in the hills just for you.";
+  document.getElementById('dishPrice').innerText = "₹" + price + "  |  " + spice;
+  document.getElementById('result').style.display = 'block';
+}
+</script>
+{% endblock %}

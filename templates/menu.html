@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}{{ collection }} menu – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="menu">
+  <div class="mhead"><div class="wrap">
+    <h2>{{ collection }}</h2>
+    <p class="mnote">All prices in ₹. Selection and availability may vary by season.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Menu collections">
+      {% for k in COLLECTIONS %}<a class="tab" role="tab" aria-selected="{{ 'true' if k==collection else 'false' }}" href="{{ url_for('menu', collection=k) }}">{{ k }}</a>{% endfor %}
+    </div>
+    <div class="banner b-{{ collection }}">
+      <div><h3>{{ banner[1] }}</h3><p>{{ banner[2] }}</p></div>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#{{ banner[0] }}"/></svg>
+    </div>
+    <div class="search"><label for="q">Search this menu</label><input id="q" type="search" placeholder="Type a dish, e.g. paneer" autocomplete="off"></div>
+    <p id="none" class="hint" hidden>No dishes match your search.</p>
+    {% for c in cats %}
+    <div class="cat">
+      <div class="ch"><span class="ic"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#{{ c.icon }}"/></svg></span><h3>{{ c.name }}</h3></div>
+      {% if c.note %}<p class="note">{{ c.note }}</p>{% endif %}
+      <div class="mlist">
+      {% for it in c['items'] %}
+        <div class="mi" data-name="{{ it['name']|lower }}">
+          <div class="mt"><span class="mn">{{ it['name'] }}</span>{% if it['description'] %}<em>{{ it['description'] }}</em>{% endif %}</div>
+          <b class="mp">{{ it['price']|inr }}</b>
+          <div class="ctl" data-id="{{ it['id'] }}">
+            {% set q = cart.get(it['id']|string, 0) %}
+            <button class="add" {% if q %}hidden{% endif %} aria-label="Add {{ it['name'] }} to cart">Add</button>
+            <span class="step" {% if not q %}hidden{% endif %}>
+              <button class="dec" aria-label="Remove one {{ it['name'] }}">−</button><output>{{ q }}</output><button class="inc" aria-label="Add one more {{ it['name'] }}">+</button>
+            </span>
+          </div>
+        </div>
+      {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+<a class="cartbar" id="cartbar" href="{{ url_for('cart') }}" {% if not cart_count %}hidden{% endif %}>
+  <span><span id="cb-n">{{ cart_count }}</span> item(s)</span><span>View cart · <b id="cb-t">{{ cart_subtotal|inr }}</b></span>
+</a>
+{% endblock %}
+{% block scripts %}
+<script>
+function setQty(id,qty,box){
+  var fd=new FormData();fd.append('qty',qty);fd.append('_csrf',window.CSRF);
+  fetch('/cart/set/'+id,{method:'POST',body:fd,headers:{'X-Requested-With':'fetch'}}).then(function(r){return r.json()}).then(function(d){
+    box.querySelector('.add').hidden=d.qty>0;box.querySelector('.step').hidden=d.qty===0;box.querySelector('output').textContent=d.qty;
+    document.getElementById('cc').textContent=d.count;document.getElementById('cb-n').textContent=d.count;document.getElementById('cb-t').textContent=d.subtotal;
+    document.getElementById('cartbar').hidden=d.count===0;
+  });
+}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;var box=b.closest('.ctl');if(!box)return;
+  var id=box.dataset.id,cur=parseInt(box.querySelector('output').textContent)||0;
+  if(b.classList.contains('add'))setQty(id,1,box);
+  else if(b.classList.contains('inc'))setQty(id,cur+1,box);
+  else if(b.classList.contains('dec'))setQty(id,cur-1,box);
+});
+document.getElementById('q').addEventListener('input',function(){
+  var t=this.value.trim().toLowerCase(),any=false;
+  document.querySelectorAll('.cat').forEach(function(c){
+    var shown=0;c.querySelectorAll('.mi').forEach(function(m){var ok=!t||m.dataset.name.indexOf(t)>-1;m.hidden=!ok;if(ok)shown++});
+    c.hidden=shown===0;if(shown)any=true;
+  });
+  document.getElementById('none').hidden=any;
+});
+</script>
+{% endblock %}

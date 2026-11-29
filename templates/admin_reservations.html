@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Reservations – Staff{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap wide">
+{% include "_admin_nav.html" %}
+<h1 class="ptitle">Reservations</h1>
+{% if not rows %}<p class="hint">No reservation requests yet.</p>{% else %}
+<table class="tbl"><thead><tr><th>Name</th><th>Phone</th><th>Guests</th><th>Date</th><th>Time</th><th>Received</th></tr></thead>
+{% for r in rows %}<tr><td>{{ r['name'] }}</td><td><a href="tel:{{ r['phone'] }}">{{ r['phone'] }}</a></td><td>{{ r['guests'] }}</td><td>{{ r['date'] }}</td><td>{{ r['time'] }}</td><td>{{ r['created'][:16] }}</td></tr>{% endfor %}
+</table>{% endif %}
+</div></section>
+{% endblock %}

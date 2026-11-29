@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block intro %}
+<div id="introbox">{% include "_intro.html" %}</div>
+<script>if(sessionStorage.getItem('pp_intro')){document.getElementById('introbox').remove()}else{sessionStorage.setItem('pp_intro','1')}</script>
+{% endblock %}
+{% block content %}
+<header class="hero" id="top"><div class="wrap">
+  <h1><span><i>Dine in</i></span><span><i>gold.</i></span></h1>
+  <div class="row">
+    <p>Pine &amp; Pour is a luxury café and dining room in the hills. Candlelit tables for two, long evenings with friends, and a menu for every hour.</p>
+    <div class="cta">
+      <a class="btn" href="{{ url_for('menu_index') }}">Order from the menu</a>
+      <a class="btn line" href="#story">Our story</a>
+    </div>
+  </div>
+</div></header>
+
+<section class="about" id="story"><div class="wrap">
+  <h2>Every plate, a standing ovation.</h2>
+  <div>
+    <p>Handcrafted coffee and tea, shakes and desserts, Indian breakfasts, long lunches and dinners worth dressing up for. All in one room with the mountains outside.</p>
+    <p>Come for a celebration, a quiet anniversary or a deal that needs a good table. We will take care of the rest.</p>
+    <div class="facts">
+      <div><b>{{ counts.values()|sum }}</b>menu categories</div>
+      <div><b>4</b>collections</div>
+      <div><b>All day</b>breakfast to dinner</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="welcome"><div class="wrap">
+  <h2>What would you like to eat?</h2>
+  <p>Order for delivery or takeaway, and pay online or in cash.</p>
+  <div class="opts">
+    {% for k, v in COLLECTIONS.items() %}
+    <a class="opt o-{{ k }}" href="{{ url_for('menu', collection=k) }}">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#{{ v[0] }}"/></svg>
+      <h3>{{ k }}</h3><span>{{ v[3] }}</span><span class="cnt">{{ counts.get(k, 0) }} categories</span>
+    </a>
+    {% endfor %}
+    <a href="/customize" class="cat-card" style="background:#7c3aed; text-decoration:none;">
+  <div style="text-align:center; padding:20px;">
+    <div style="font-size:50px;">✨</div>
+    <h3 style="color:#fde68a;">AI Customizer</h3>
+    <p style="color:white;">Make your own dish!<br>Spicy, Cheesy, Healthy</p>
+    <p style="color:white; font-size:13px;"><b>Try Now →</b></p>
+  </div>
+</a>
+  </div>
+</div></section>
+
+<section class="duo" id="tasting">
+  <div class="d1"><h2>Date night.</h2><p>Our Couple Dinner serves two mains, two drinks and a shared dessert for ₹899. Add the Grand Feast, ₹1,999, for a night worth remembering.</p><a class="btn" href="#reserve">Book a table for two</a></div>
+  <div class="d2"><h2>Student nights.</h2><p>Pizza Dinner with sides and a mocktail is ₹399. A Burger Combo is ₹280. Bring the whole group.</p><a class="btn" href="#reserve">Book for the group</a></div>
+</section>
+
+<section class="reserve" id="reserve"><div class="wrap">
+  <div>
+    <h2>Reserve your table.</h2>
+    <p>Tell us when and how many. We will confirm by phone within a few hours.</p>
+  </div>
+  <form method="post" action="{{ url_for('reserve') }}">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+    <label class="full">Full name<input name="n" required autocomplete="name" value="{{ user['name'] if user else '' }}"></label>
+    <label>Phone<input name="p" type="tel" required autocomplete="tel" value="{{ user['phone'] if user else '' }}"></label>
+    <label>Guests<select name="g"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+    <label>Date<input name="d" type="date" required></label>
+    <label>Time<select name="t"><option>9:00 am</option><option>11:00 am</option><option>1:00 pm</option><option>4:00 pm</option><option>7:00 pm</option><option>8:30 pm</option></select></label>
+    <div class="full"><button class="btn" type="submit">Request reservation</button></div>
+  </form>
+</div></section>
+{% endblock %}

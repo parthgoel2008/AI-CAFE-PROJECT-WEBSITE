@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Your cart – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap">
+<h1 class="ptitle">Your cart</h1>
+{% if not lines %}
+  <p class="hint">Your cart is empty.</p><a class="btn" href="{{ url_for('menu_index') }}">Browse the menu</a>
+{% else %}
+<table class="tbl">
+  <thead><tr><th>Dish</th><th>Price</th><th>Quantity</th><th class="r">Subtotal</th></tr></thead>
+  {% for l in lines %}
+  <tr>
+    <td>{{ l.item['name'] }}</td><td>{{ l.item['price']|inr }}</td>
+    <td><form method="post" action="{{ url_for('cart_set', iid=l.item['id']) }}" class="inl">
+      <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+      <input type="number" name="qty" min="0" max="50" value="{{ l.qty }}" aria-label="Quantity for {{ l.item['name'] }}"><button class="btn sm line" type="submit">Update</button></form></td>
+    <td class="r">{{ l.sub|inr }}</td>
+  </tr>
+  {% endfor %}
+  <tr class="tot"><td colspan="3">Subtotal</td><td class="r">{{ subtotal|inr }}</td></tr>
+</table>
+<p class="muted">Set the quantity to 0 to remove a dish. Delivery charges, if any, are added at checkout.</p>
+<p><a class="btn line" href="{{ url_for('menu_index') }}">Add more dishes</a> <a class="btn" href="{{ url_for('checkout') }}">Go to checkout</a></p>
+{% endif %}
+</div></section>
+{% endblock %}

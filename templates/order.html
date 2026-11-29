@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Order #{{ o['id'] }} – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap">
+<h1 class="ptitle">Thank you, {{ o['name'].split()[0] }}.</h1>
+<p>Order #{{ o['id'] }} · <span class="badge">{{ o['status'] }}</span> <span class="badge pay">{{ o['pay_status'] }}</span></p>
+<table class="tbl">
+  <thead><tr><th>Dish</th><th>Qty</th><th class="r">Amount</th></tr></thead>
+  {% for l in lines %}<tr><td>{{ l['name'] }}</td><td>{{ l['qty'] }}</td><td class="r">{{ (l['price']*l['qty'])|inr }}</td></tr>{% endfor %}
+  <tr><td colspan="2">Delivery</td><td class="r">{{ 'Free' if o['delivery_fee']==0 else o['delivery_fee']|inr }}</td></tr>
+  <tr class="tot"><td colspan="2">Total</td><td class="r">{{ o['total']|inr }}</td></tr>
+</table>
+<p>{{ label[o['payment_method']] }} · {% if o['order_type']=='delivery' %}Delivering to: {{ o['address'] }}{% else %}Takeaway{% endif %}</p>
+{% if o['payment_method']=='cod' %}<p class="muted">Please keep {{ o['total']|inr }} in cash ready.</p>{% endif %}
+{% if o['pay_status']=='Verifying payment' %}<p class="muted">We are checking your UPI payment (ref {{ o['pay_ref'] }}). We will start your order once it is confirmed.</p>{% endif %}
+<p><a class="btn" href="{{ url_for('menu_index') }}">Order more</a> <a class="btn line" href="{{ url_for('my_orders') }}">My orders</a></p>
+</div></section>
+{% endblock %}

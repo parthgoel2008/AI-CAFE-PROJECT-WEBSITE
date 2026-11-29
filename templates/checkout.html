@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Checkout – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap">
+<h1 class="ptitle">Checkout</h1>
+<div class="two">
+<form method="post" class="lform stack">
+  <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+  <fieldset><legend>How would you like your order?</legend>
+    <label class="radio"><input type="radio" name="order_type" value="delivery" {{ 'checked' if form.get('order_type')=='delivery' }}> Delivery</label>
+    <label class="radio"><input type="radio" name="order_type" value="takeaway" {{ 'checked' if form.get('order_type')=='takeaway' }}> Takeaway (collect at the restaurant)</label>
+  </fieldset>
+  <label>Full name<input name="name" value="{{ form.get('name','') }}" required autocomplete="name"></label>
+  <label>Phone<input name="phone" type="tel" value="{{ form.get('phone','') }}" required autocomplete="tel"></label>
+  <label id="addr">Delivery address<textarea name="address" rows="3" autocomplete="street-address">{{ form.get('address','') }}</textarea></label>
+  <label>Notes for the kitchen (optional)<input name="notes" value="{{ form.get('notes','') }}"></label>
+  <fieldset><legend>Payment method</legend>
+    {% for key, label, hint in methods %}
+    <label class="radio"><input type="radio" name="payment_method" value="{{ key }}" {{ 'checked' if form.get('payment_method')==key }}> <span><b>{{ label }}</b><br><small>{{ hint }}</small></span></label>
+    {% endfor %}
+  </fieldset>
+  <button class="btn" type="submit">Place order</button>
+</form>
+<aside class="summary">
+  <h3>Order summary</h3>
+  {% for l in lines %}<div class="srow"><span>{{ l.item['name'] }} × {{ l.qty }}</span><span>{{ l.sub|inr }}</span></div>{% endfor %}
+  <div class="srow"><span>Subtotal</span><span>{{ subtotal|inr }}</span></div>
+  <div class="srow"><span>Delivery</span><span>{{ 'Free' if fee==0 else fee|inr }}</span></div>
+  <div class="srow tot"><span>Total (delivery)</span><span>{{ (subtotal+fee)|inr }}</span></div>
+  <p class="muted">Takeaway orders have no delivery charge.</p>
+</aside>
+</div>
+</div></section>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var a=document.getElementById('addr');
+  function t(){var d=document.querySelector('input[name=order_type]:checked').value==='delivery';a.hidden=!d;a.querySelector('textarea').required=d}
+  document.querySelectorAll('input[name=order_type]').forEach(function(r){r.addEventListener('change',t)});t();
+})();
+</script>
+{% endblock %}

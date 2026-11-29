@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Orders – Staff{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap wide">
+{% include "_admin_nav.html" %}
+<h1 class="ptitle">Orders</h1>
+{% if default_pw %}<div class="demo">You are still using the default admin password. Set the ADMIN_PASSWORD environment variable before going live.</div>{% endif %}
+{% if not orders %}<p class="hint">No orders yet.</p>{% endif %}
+{% for o in orders %}
+<div class="ocard">
+  <div class="ohead"><b>#{{ o['id'] }}</b> · {{ o['created'][:16] }} · {{ o['name'] }} · <a href="tel:{{ o['phone'] }}">{{ o['phone'] }}</a>
+    <span class="r"><b>{{ o['total']|inr }}</b></span></div>
+  <div>{{ 'Delivery to ' ~ o['address'] if o['order_type']=='delivery' else 'Takeaway' }}{% if o['notes'] %} · Note: {{ o['notes'] }}{% endif %}</div>
+  <ul class="oitems">{% for l in items.get(o['id'], []) %}<li>{{ l['qty'] }} × {{ l['name'] }} <span>{{ (l['price']*l['qty'])|inr }}</span></li>{% endfor %}</ul>
+  <form method="post" action="{{ url_for('admin_order_update', oid=o['id']) }}" class="lform inl">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+    <span>{{ label[o['payment_method']] }} · <b>{{ o['pay_status'] }}</b>{% if o['pay_ref'] %} · ref {{ o['pay_ref'] }}{% endif %}</span>
+    <select name="status" aria-label="Order status">{% for s in statuses %}<option {{ 'selected' if o['status']==s }}>{{ s }}</option>{% endfor %}</select>
+    <button class="btn sm" type="submit">Save status</button>
+    {% if o['pay_status'] not in ('Paid',) %}<button class="btn sm line" name="mark_paid" value="1" type="submit">Mark as paid</button>{% endif %}
+  </form>
+</div>
+{% endfor %}
+</div></section>
+{% endblock %}

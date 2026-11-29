@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}My orders – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap">
+<h1 class="ptitle">My orders</h1>
+{% if not orders %}<p class="hint">You have not placed an order yet.</p><a class="btn" href="{{ url_for('menu_index') }}">Browse the menu</a>
+{% else %}
+<table class="tbl">
+  <thead><tr><th>Order</th><th>Date</th><th>Payment</th><th>Status</th><th class="r">Total</th></tr></thead>
+  {% for o in orders %}<tr><td><a href="{{ url_for('order_view', oid=o['id']) }}">#{{ o['id'] }}</a></td><td>{{ o['created'][:16] }}</td><td>{{ label[o['payment_method']] }} · {{ o['pay_status'] }}</td><td>{{ o['status'] }}</td><td class="r">{{ o['total']|inr }}</td></tr>{% endfor %}
+</table>
+{% endif %}
+</div></section>
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Login or register – Pine &amp; Pour{% endblock %}
+{% block content %}
+<div class="auth">
+  <aside class="auth-art"><h2>Your table is waiting.</h2><p>Log in or create an account to order and track your food.</p></aside>
+  <section class="auth-form lform">
+    <div class="tabs" role="tablist">
+      <a role="tab" class="tab" aria-selected="{{ 'true' if mode=='in' else 'false' }}" href="{{ url_for('account', mode='in', next=next) }}">Login</a>
+      <a role="tab" class="tab" aria-selected="{{ 'true' if mode=='up' else 'false' }}" href="{{ url_for('account', mode='up', next=next) }}">Register</a>
+    </div>
+    <form method="post">
+      <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+      <input type="hidden" name="mode" value="{{ mode }}">
+      <input type="hidden" name="next" value="{{ next }}">
+      {% if mode == 'up' %}
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>Password (6 or more characters)<input name="password" type="password" required minlength="6" autocomplete="new-password"></label>
+      <button class="btn" type="submit">Create account</button>
+      {% else %}
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="btn" type="submit">Login</button>
+      {% endif %}
+    </form>
+  </section>
+</div>
+{% endblock %}

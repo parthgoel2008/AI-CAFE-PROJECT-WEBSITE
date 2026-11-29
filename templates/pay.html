@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Pay – Pine &amp; Pour{% endblock %}
+{% block content %}
+<section class="page"><div class="wrap narrow">
+<h1 class="ptitle">Pay {{ o['total']|inr }}</h1>
+<p class="muted">Order #{{ o['id'] }} · {{ label[o['payment_method']] }}</p>
+<form method="post" class="lform stack">
+  <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+  {% if upi_link %}
+    <p>1. Tap the button to open your UPI app with the amount filled in.</p>
+    <p><a class="btn" href="{{ upi_link }}">Pay {{ o['total']|inr }} with UPI</a></p>
+    <p class="muted">On a computer, pay to UPI ID <b>{{ upi_id }}</b> from your phone.</p>
+    <p>2. Enter the reference number from your payment app so we can confirm it.</p>
+    <label>UPI reference number<input name="ref" required inputmode="numeric" autocomplete="off"></label>
+    <button class="btn" type="submit">I have paid</button>
+  {% else %}
+    {% if o['payment_method'] == 'netbanking' %}
+    <label>Choose your bank<select name="bank">{% for b in banks %}<option>{{ b }}</option>{% endfor %}</select></label>
+    {% endif %}
+    <p class="demo"><b>Demo mode.</b> No money moves and no {{ 'card' if o['payment_method']=='card' else 'payment' }} details are collected. Real {{ label[o['payment_method']]|lower }} payments need a payment gateway account, set up as described in the README.</p>
+    <button class="btn" type="submit">Complete demo payment</button>
+  {% endif %}
+</form>
+</div></section>
+{% endblock %}

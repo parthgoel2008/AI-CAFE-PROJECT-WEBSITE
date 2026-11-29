@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="icon" href="/static/logo.png">
+  <link rel="manifest" href="/static/manifest.json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}Pine &amp; Pour – Fine Dining in the Hills{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='extra.css') }}">
+<link rel="manifest" href="/static/manifest.json">
+<meta name="theme-color" content="#c9a24b">
+<meta name="csrf" content="{{ csrf_token() }}">
+</head>
+<body>
+{% include "_symbols.html" %}
+{% block intro %}{% endblock %}
+<nav aria-label="Main"><div class="wrap">
+  <a href="{{ url_for('home') }}" class="logo">Pine &amp; Pour</a>
+  <ul>
+    <li><a href="{{ url_for('home') }}#story">Our story</a></li>
+    <li><a href="{{ url_for('menu_index') }}">Menu</a></li>
+    <li><a href="{{ url_for('home') }}#reserve">Reserve</a></li>
+  </ul>
+  <div class="navr">
+    <a class="cartlink" href="{{ url_for('cart') }}" aria-label="Cart">Cart <span class="cc" id="cc">{{ cart_count }}</span></a>
+    {% if user %}
+      <span id="nin"><a href="{{ url_for('my_orders') }}">{{ user['name'].split()[0] }}</a><a class="btn line" href="{{ url_for('logout') }}">Log out</a></span>
+    {% else %}
+      <a class="btn" href="{{ url_for('account') }}">Login or register</a>
+    {% endif %}
+  </div>
+</div></nav>
+{% with msgs = get_flashed_messages() %}{% if msgs %}<div class="flashes" role="status">{% for m in msgs %}<div class="flash">{{ m }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+{% block content %}{% endblock %}
+<footer>
+  <div class="wrap">
+    <div><div class="logo">Pine &amp; Pour</div>Fine dining and café. Open daily, breakfast to dinner.</div>
+    <div>{{ shop_address }}<br>{{ shop_phone }}<br><a href="{{ url_for('admin_login') }}">Staff sign in</a></div>
+  </div>
+</footer>
+<script>
+window.CSRF=document.querySelector('meta[name=csrf]').content;
+</script>
+{% block scripts %}{% endblock %}
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/static/sw.js');
+}
+</script>
+</body>
+</html>
